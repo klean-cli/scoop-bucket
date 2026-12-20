@@ -1,10 +1,10 @@
 {
-    "version": "1.8.6",
+    "version": "1.8.7",
     "description": "Safe, efficient CLI for cleaning development environments",
     "homepage": "https://github.com/danil0ws/klean",
     "license": "MIT OR Apache-2.0",
-    "url": "https://github.com/danil0ws/klean/releases/download/v1.8.6/klean-v1.8.6-x86_64-pc-windows-msvc.zip",
-    "hash": "8aeeaed000c1f3f9490a21f955a22af5b37266f46f0ad74d67a2768ad7d6bb2e",
+    "url": "https://github.com/danil0ws/klean/releases/download/v1.8.7/klean-v1.8.7-x86_64-pc-windows-msvc.zip",
+    "hash": "e6fb199d6ec9f740fbb5d4e1ad8870dee44fc82faa5f1fe7626e7a92ba443e31",
     "bin": "klean.exe",
     "checkver": "github",
     "autoupdate": {
